@@ -1,0 +1,8 @@
+# gotap-generated bindings (built during Docker build)
+src/parameters.ts
+
+# Dependency directories
+node_modules/
+
+# Logs
+*.log

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: Tool Spec TypeScript template
+message: >-
+  Please replace this citation information with appropriate
+  metadata for your tool
+type: software
+authors:
+  - given-names: Mirko
+    family-names: Mälicke
+    email: mirko.maelicke@KIT.edu
+    affiliation: >-
+      Institute for Water and Environment, Hydrology,
+      Karlsruhe Institute for Technology (KIT)
+    orcid: 'https://orcid.org/0000-0002-0424-2651'
+repository-code: 'https://github.com/tool-spec/tool_template_typescript'
+url: 'https://tool-spec.github.io/tool-specs/'
+abstract: >-
+  This is a Github repository template for scientific data
+  (pre-)processing tools following the tool specs
+  (https://tool-spec.github.io/tool-specs/) for
+  containerized scientific tools using TypeScript.
+keywords:
+  - docker
+  - tool-spec
+  - typescript
+license: GPL-3.0
+version: 0.1.0
+date-released: '2026-02-20'
