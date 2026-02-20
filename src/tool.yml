@@ -19,10 +19,6 @@ tools:
       foo_array:
         type: integer
         array: true
-      foo_matrix:
-        type: asset
-      foo_csv:
-        type: asset
     data:
       foo_matrix:
         extension: dat
